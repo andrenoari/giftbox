@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>for you</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300..700&family=Noto+Serif+Tamil:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<main>
+  <section class="scene hero" id="hero">
+    <p class="kicker">someone made you this</p>
+    <h1 class="kinetic" id="nameTitle" aria-label="her name"></h1>
+    <p class="tamil" lang="ta">இனிய பிறந்தநாள் வாழ்த்துக்கள்</p>
+    <p class="date">10 · 12 · 2026</p>
+    <div class="scroll-cue" aria-hidden="true"><span></span></div>
+  </section>
+
+  <section class="scene deck-scene" id="deck">
+    <p class="kicker rv">reasons, in no order</p>
+    <div class="deck-wrap rv">
+      <div class="deck" id="deckEl"></div>
+    </div>
+    <p class="deck-hint" id="deckHint">tap the card</p>
+  </section>
+
+  <section class="scene cake-scene" id="cake">
+    <p class="kicker rv">one thing left to do</p>
+    <div class="cake rv">
+      <div class="candles" id="candles"></div>
+      <div class="tier t2"></div>
+      <div class="tier t1"></div>
+      <div class="plate"></div>
+    </div>
+    <p class="blow-hint" id="blowHint">make a wish, then blow</p>
+    <button class="mic-btn" id="micBtn">let me hear you blow</button>
+    <button class="mic-btn ghost" id="tapBlow" hidden>no mic? tap to blow</button>
+    <p class="blow-msg" id="blowMsg" hidden></p>
+  </section>
+
+  <section class="scene letter-scene" id="letter">
+    <p class="kicker rv">lastly</p>
+    <div class="letter rv" id="letterEl"></div>
+    <p class="sign rv">— ariful</p>
+  </section>
+</main>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="app.js"></script>
+</body>
+</html>
